@@ -86,6 +86,7 @@ void	process_command(t_exec *exec, t_node *cmd, t_node *head, char **envp);
 int		wait_for_children(t_exec *exec);
 
 // Utility functions
+void	trace_log(const char *format, ...);
 void	free_split(char **split);
 void	free_node_list(t_node *head);
 void	perror_exit(char *msg, int exit_code, t_node *head);

@@ -87,6 +87,11 @@ int	wait_for_children(t_exec *exec)
 	while (i < exec->cmd_count)
 	{
 		waitpid(exec->pids[i], &status, 0);
+		if (WIFEXITED(status))
+			trace_log("parent: child %d exited with %d",
+				i + 1, WEXITSTATUS(status));
+		else
+			trace_log("parent: child %d was killed", i + 1);
 		if (i == exec->cmd_count - 1)
 		{
 			if (WIFEXITED(status))

@@ -4,7 +4,7 @@ SRC_DIR = src
 INC_DIR = inc
 LIB_DIR = lib
 
-SRC_FILES = main.c parse_utils.c parse.c pipex.c utils.c utils2.c
+SRC_FILES = main.c parse_utils.c parse.c pipex.c utils.c utils2.c trace.c
 
 SRCS = $(addprefix $(SRC_DIR)/, $(SRC_FILES))
 OBJS = $(SRCS:.c=.o)
